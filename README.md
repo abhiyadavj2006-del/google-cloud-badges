@@ -28,7 +28,7 @@ each badge, plus the badge images themselves.
 | 11 | Elastic Google Cloud Infrastructure: Scaling and Automation | Course | Nov 10, 2026 | [11-elastic-google-cloud-infrastructure](11-elastic-google-cloud-infrastructure/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531025983773237248/) |
 | 12 | Create Your First Gemini Enterprise Application | Skill badge | Nov 9, 2026 | [12-gemini-enterprise-application](12-gemini-enterprise-application/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531286037961158656/) |
 | 13 | Configure Service Accounts and IAM Roles for Google Cloud | Skill badge | Nov 9, 2026 | [13-service-accounts-iam-roles](13-service-accounts-iam-roles/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531634519448379392/) |
-| 14 | The Basics of Google Cloud Compute | Skill badge | Nov 9, 2026 | [14-basics-google-cloud-compute](14-basics-google-cloud-compute/) | — |
+| 14 | The Basics of Google Cloud Compute | Skill badge | Nov 9, 2026 | [14-basics-google-cloud-compute](14-basics-google-cloud-compute/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531960030372188160/) |
 | 15 | Essential Google Cloud Infrastructure: Core Services | Course | Nov 9, 2026 | [15-essential-core-services](15-essential-core-services/) | — |
 | 16 | Essential Google Cloud Infrastructure: Foundation | Course | Nov 9, 2026 | [16-essential-foundation](16-essential-foundation/) | — |
 | 17 | Google Cloud Fundamentals: Core Infrastructure | Course | Nov 9, 2026 | [17-gcp-fundamentals-core-infrastructure](17-gcp-fundamentals-core-infrastructure/) | — |
