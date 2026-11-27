@@ -1,0 +1,26 @@
+{
+  "displayName": "High checkout latency",
+  "documentation": {
+    "content": "Alert when the custom checkout_latency_ms metric stays above 500 ms.",
+    "mimeType": "text/markdown"
+  },
+  "conditions": [
+    {
+      "displayName": "Checkout latency above 500ms",
+      "conditionThreshold": {
+        "filter": "metric.type=\"custom.googleapis.com/checkout_latency_ms\" resource.type=\"global\"",
+        "comparison": "COMPARISON_GT",
+        "thresholdValue": 500,
+        "duration": "300s",
+        "aggregations": [
+          {
+            "alignmentPeriod": "60s",
+            "perSeriesAligner": "ALIGN_MEAN"
+          }
+        ]
+      }
+    }
+  ],
+  "combiner": "OR",
+  "enabled": true
+}

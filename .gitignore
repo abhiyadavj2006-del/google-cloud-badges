@@ -1,0 +1,23 @@
+# Credentials and secrets — never commit these
+*.json
+!alert-policy.json
+.env
+*.pem
+*.key
+service-account*.json
+key.json
+
+# Terraform state and caches
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS / editor
+.DS_Store
