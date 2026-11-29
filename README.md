@@ -29,8 +29,8 @@ each badge, plus the badge images themselves.
 | 12 | Create Your First Gemini Enterprise Application | Skill badge | Nov 9, 2026 | [12-gemini-enterprise-application](12-gemini-enterprise-application/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531286037961158656/) |
 | 13 | Configure Service Accounts and IAM Roles for Google Cloud | Skill badge | Nov 9, 2026 | [13-service-accounts-iam-roles](13-service-accounts-iam-roles/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531634519448379392/) |
 | 14 | The Basics of Google Cloud Compute | Skill badge | Nov 9, 2026 | [14-basics-google-cloud-compute](14-basics-google-cloud-compute/) | [Post](https://www.linkedin.com/feed/update/urn:li:activity:7531960030372188160/) |
-| 15 | Essential Google Cloud Infrastructure: Core Services | Course | Nov 9, 2026 | [15-essential-core-services](15-essential-core-services/) | — |
-| 16 | Essential Google Cloud Infrastructure: Foundation | Course | Nov 9, 2026 | [16-essential-foundation](16-essential-foundation/) | — |
+| 15 | Essential Google Cloud Infrastructure: Core Services | Course | Nov 9, 2026 | [15-essential-core-services](15-essential-core-services/) | [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7532369018997932032/) |
+| 16 | Essential Google Cloud Infrastructure: Foundation | Course | Nov 9, 2026 | [16-essential-foundation](16-essential-foundation/) | [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:activity:7532706303341756416/) |
 | 17 | Google Cloud Fundamentals: Core Infrastructure | Course | Nov 9, 2026 | [17-gcp-fundamentals-core-infrastructure](17-gcp-fundamentals-core-infrastructure/) | — |
 | 18 | Build a Certification Study Guide: ACE Exam Prep | Course | Nov 9, 2026 | [18-ace-exam-prep-study-guide](18-ace-exam-prep-study-guide/) | — |
 | 19 | Migrate MySQL Data to Cloud SQL Using Database Migration Service | Skill badge | Nov 7, 2026 | [19-migrate-mysql-cloud-sql](19-migrate-mysql-cloud-sql/) | [Credly](https://www.credly.com/earner/earned/share/3c3c7f57-c34f-4ffc-89fa-a438d7f7e6dd) |
