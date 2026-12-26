@@ -55,7 +55,8 @@ are published.
    key files or `.env` files are in this repo. Scripts that need a key read
    it from an environment variable.
 4. **Badge images are my earned badges.** They come from my public Google
-   Skills profile. Two images are missing: Getting Started with Google
-   Kubernetes Engine (no image file was saved on my machine) and the
-   Introduction to Generative AI badge image is a render of the saved PDF
-   of my badge page, since Google Skills offers no image download for it.
+   Skills profile. All 21 badge images are in `badges/` (the Getting
+   Started with Google Kubernetes Engine image was added on Dec 26, 2026).
+   The Introduction to Generative AI badge image is a render of the saved
+   PDF of my badge page, since Google Skills offers no image download
+   for it.
